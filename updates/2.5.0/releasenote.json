@@ -1,0 +1,97 @@
+{
+  "summary": "New desktop and tablet support with a redesigned look, smarter Home and better backups.",
+  "releaseNotes": [
+    {
+      "type": "new",
+      "text": "Bookly now runs on Windows and large screens, with a new desktop layout built for mouse and keyboard."
+    },
+    {
+      "type": "new",
+      "text": "New desktop sidebar: your profile, quick search, Home, Books, Calendar and Settings in a floating panel that folds down to icons."
+    },
+    {
+      "type": "new",
+      "text": "Press Ctrl+K (Cmd+K on Mac and iPad keyboards) to open Quick Search from anywhere."
+    },
+    {
+      "type": "new",
+      "text": "Desktop Home: a greeting with quick actions, plus side-by-side Books, Notes and Upcoming panels."
+    },
+    {
+      "type": "new",
+      "text": "Desktop Books: a roomier library with sorting, collections and a dedicated notes pane."
+    },
+    {
+      "type": "new",
+      "text": "Desktop Settings: a two-column layout that keeps every setting one click away."
+    },
+    {
+      "type": "new",
+      "text": "Tablet and iPad layouts that use the extra space instead of stretching the phone design."
+    },
+    {
+      "type": "new",
+      "text": "Redesigned Home with an 'Up next' card that shows your next event or task at a glance."
+    },
+    {
+      "type": "new",
+      "text": "Redesigned Settings, Profile and Backups screens with a cleaner look and clearer grouping."
+    },
+    {
+      "type": "new",
+      "text": "Backups: schedule automatic backups, and export or import from one screen."
+    },
+    {
+      "type": "new",
+      "text": "New Logs screen under Settings for troubleshooting, so problems are easier to report."
+    },
+    {
+      "type": "new",
+      "text": "New animated empty states for Books, Notes and Upcoming, with a clear button to get started."
+    },
+    {
+      "type": "new",
+      "text": "Plan limits are now shown in the app, with an upgrade screen that lists what each plan includes."
+    },
+    {
+      "type": "improved",
+      "text": "The loading screen now matches the new Home layout, including a desktop version."
+    },
+    {
+      "type": "improved",
+      "text": "Empty panels on desktop Home now shrink to fit instead of leaving large blank areas."
+    },
+    {
+      "type": "improved",
+      "text": "Books on the Home shelf are drawn with softer shadows, so covers no longer look cut off at the edges."
+    },
+    {
+      "type": "improved",
+      "text": "The books empty-state art is wider and easier to read."
+    },
+    {
+      "type": "improved",
+      "text": "The options button in the Books header is now a clear three-dots 'More options' icon."
+    },
+    {
+      "type": "improved",
+      "text": "Smoother animations and lighter transitions across Home, Books and Settings."
+    },
+    {
+      "type": "improved",
+      "text": "Notification and reminder scheduling is more reliable after restarts."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed the sidebar sitting behind the clock and status bar on tablets."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed a visible glow behind book covers on the Home shelf."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed layout overflows on small phone screens in Settings and Home."
+    }
+  ]
+}

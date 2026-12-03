@@ -1,0 +1,272 @@
+[
+  {
+    "version": "2.5.0",
+    "build": 3,
+    "releaseDate": "2026-11-27",
+    "url": "https://github.com/AmiinMukhtaar/Bookly/releases/download/v2.5.0/Bookly2.5.0.apk",
+    "playStoreUrl": null,
+    "sizeMb": 50.0,
+    "required": false,
+    "minSupportedBuild": 1,
+    "releaseNotes": [
+      {
+        "type": "new",
+        "text": "Bookly now runs on Windows and large screens, with a new desktop layout built for mouse and keyboard."
+      },
+      {
+        "type": "new",
+        "text": "New desktop sidebar: your profile, quick search, Home, Books, Calendar and Settings in a floating panel that folds down to icons."
+      },
+      {
+        "type": "new",
+        "text": "Press Ctrl+K (Cmd+K on Mac and iPad keyboards) to open Quick Search from anywhere."
+      },
+      {
+        "type": "new",
+        "text": "Desktop Home: a greeting with quick actions, plus side-by-side Books, Notes and Upcoming panels."
+      },
+      {
+        "type": "new",
+        "text": "Desktop Books: a roomier library with sorting, collections and a dedicated notes pane."
+      },
+      {
+        "type": "new",
+        "text": "Desktop Settings: a two-column layout that keeps every setting one click away."
+      },
+      {
+        "type": "new",
+        "text": "Tablet and iPad layouts that use the extra space instead of stretching the phone design."
+      },
+      {
+        "type": "new",
+        "text": "Redesigned Home with an 'Up next' card that shows your next event or task at a glance."
+      },
+      {
+        "type": "new",
+        "text": "Redesigned Settings, Profile and Backups screens with a cleaner look and clearer grouping."
+      },
+      {
+        "type": "new",
+        "text": "Backups: schedule automatic backups, and export or import from one screen."
+      },
+      {
+        "type": "new",
+        "text": "New Logs screen under Settings for troubleshooting, so problems are easier to report."
+      },
+      {
+        "type": "new",
+        "text": "New animated empty states for Books, Notes and Upcoming, with a clear button to get started."
+      },
+      {
+        "type": "new",
+        "text": "Plan limits are now shown in the app, with an upgrade screen that lists what each plan includes."
+      },
+      {
+        "type": "improved",
+        "text": "The loading screen now matches the new Home layout, including a desktop version."
+      },
+      {
+        "type": "improved",
+        "text": "Empty panels on desktop Home now shrink to fit instead of leaving large blank areas."
+      },
+      {
+        "type": "improved",
+        "text": "Books on the Home shelf are drawn with softer shadows, so covers no longer look cut off at the edges."
+      },
+      {
+        "type": "improved",
+        "text": "The books empty-state art is wider and easier to read."
+      },
+      {
+        "type": "improved",
+        "text": "The options button in the Books header is now a clear three-dots 'More options' icon."
+      },
+      {
+        "type": "improved",
+        "text": "Smoother animations and lighter transitions across Home, Books and Settings."
+      },
+      {
+        "type": "improved",
+        "text": "Notification and reminder scheduling is more reliable after restarts."
+      },
+      {
+        "type": "fixed",
+        "text": "Fixed the sidebar sitting behind the clock and status bar on tablets."
+      },
+      {
+        "type": "fixed",
+        "text": "Fixed a visible glow behind book covers on the Home shelf."
+      },
+      {
+        "type": "fixed",
+        "text": "Fixed layout overflows on small phone screens in Settings and Home."
+      }
+    ],
+    "summary": "New desktop and tablet support with a redesigned look, smarter Home and better backups."
+  },
+  {
+    "version": "2.0.0",
+    "build": 2,
+    "releaseDate": "2026-10-20",
+    "url": "https://github.com/AmiinMukhtaar/Bookly/releases/download/v2.0.0/Bookly2.0.0.apk",
+    "playStoreUrl": null,
+    "sizeMb": 48.2,
+    "required": false,
+    "minSupportedBuild": 1,
+    "releaseNotes": [
+      {
+        "type": "new",
+        "text": "Refreshed the app experience across Home, Books, Notes, Calendar, Tasks, Profile, and Settings, with improved layouts and navigation."
+      },
+      {
+        "type": "new",
+        "text": "Updated Home with a clearer dashboard, quick actions for common tasks, and easier access to search and notifications."
+      },
+      {
+        "type": "new",
+        "text": "Customize books and collections with names, icons, cover colors, and patterns; sort and organize your library."
+      },
+      {
+        "type": "new",
+        "text": "Organize notes with folders, filters, favorites, and a more customizable Books sidebar."
+      },
+      {
+        "type": "new",
+        "text": "Share books by link and collaborate on shared book content; find collaborators using usernames."
+      },
+      {
+        "type": "new",
+        "text": "Expanded the note editor with richer formatting and insertable content, including lists, checklists, tables, quotes, callouts, and links."
+      },
+      {
+        "type": "new",
+        "text": "Canvas Mode adds a freeform workspace with selection, drawing, highlighting, erasing, text, shapes, stickers, and other canvas objects."
+      },
+      {
+        "type": "new",
+        "text": "Customize the editor toolbar and note appearance, including available tools and page styling options."
+      },
+      {
+        "type": "new",
+        "text": "Record and manage voice clips in notes, with playback controls for seeking and speed."
+      },
+      {
+        "type": "new",
+        "text": "Read PDFs in Bookly with page navigation, text search, zoom controls, and support for opening PDF files from other Android apps."
+      },
+      {
+        "type": "new",
+        "text": "Use the redesigned Calendar to browse dates and manage scheduled events, with event times and reminders."
+      },
+      {
+        "type": "new",
+        "text": "Create and track tasks with due dates, completion status, and reminders."
+      },
+      {
+        "type": "new",
+        "text": "The Notifications Center brings task reminders, upcoming events, and collaboration invitations together; home-screen widgets show task and calendar information."
+      },
+      {
+        "type": "new",
+        "text": "Added contextual getting-started guides for Books, Calendar, and Tasks."
+      },
+      {
+        "type": "new",
+        "text": "Export and import JSON backups for books, notes, and folders; import merges supported data. Tasks, calendar events, and voice recordings are not included."
+      },
+      {
+        "type": "new",
+        "text": "Manage your profile with username and photo options, app PIN and biometrics, password recovery, and scheduled account deletion with a grace period and cancellation option. Permanent deletion requires the server-side service to be deployed."
+      },
+      {
+        "type": "fixed",
+        "text": "Improved sign-in response handling and authentication error reporting."
+      },
+      {
+        "type": "fixed",
+        "text": "Improved PDF opening and reader error handling."
+      },
+      {
+        "type": "fixed",
+        "text": "Improved notification, reminder, and widget reliability."
+      },
+      {
+        "type": "fixed",
+        "text": "Fixed guide navigation so each first-time guide targets the correct Books, Calendar, or Tasks screen and action."
+      },
+      {
+        "type": "new",
+        "text": "Note editor tour: the first-time guide now introduces the title, the + insert menu, the toolbar and the note options menu."
+      },
+      {
+        "type": "new",
+        "text": "Books guide now covers folders (open the menu and tap +), opening and editing a note, the book options menu and Note card style."
+      },
+      {
+        "type": "new",
+        "text": "Calendar guide explains each part of the New event sheet - title, description, date, time and priority - and moves on when you tap Add."
+      },
+      {
+        "type": "new",
+        "text": "Event cards in the calendar now react while you press and hold, so you can tell the edit menu is opening."
+      },
+      {
+        "type": "new",
+        "text": "Redesigned Update available screen with a cleaner layout and a short, grouped preview of what's new."
+      },
+      {
+        "type": "new",
+        "text": "Release notes now list every version, newest first, with notes grouped as New, Improved and Fixed."
+      },
+      {
+        "type": "new",
+        "text": "Releases can now include pictures and videos: tap a picture to view it full screen, tap a video to play it in your browser or video app."
+      },
+      {
+        "type": "improved",
+        "text": "Guide steps now wait when another screen is open on top of their target, instead of skipping ahead."
+      },
+      {
+        "type": "improved",
+        "text": "Guide highlights now stay visible above sheets, dialogs and popup menus."
+      },
+      {
+        "type": "improved",
+        "text": "Release notes can now hold up to 80 notes per version, and repeated lines are removed automatically."
+      },
+      {
+        "type": "fixed",
+        "text": "Fixed 'View all' in the update screen showing only the latest version."
+      },
+      {
+        "type": "fixed",
+        "text": "Fixed the folder step of the Books guide pointing at a button that is not shown."
+      },
+      {
+        "type": "fixed",
+        "text": "Fixed guides finishing before the action was actually completed."
+      }
+    ],
+    "summary": "Smarter first-time guides, a redesigned update screen and full release history."
+  },
+  {
+    "version": "1.0.0",
+    "build": 1,
+    "releaseDate": "2026-09-20",
+    "url": "https://github.com/AmiinMukhtaar/Bookly/releases/download/v1.0.0/Bookly.apk",
+    "sizeMb": 45.0,
+    "playStoreUrl": null,
+    "required": false,
+    "minSupportedBuild": 1,
+    "releaseNotes": [
+      {
+        "type": "new",
+        "text": "Introducing Bookly — your all-in-one space for notes, books, tasks, and calendar events."
+      },
+      {
+        "type": "new",
+        "text": "Introducing Bookly — your all-in-one space for notes, books, tasks, and calendar events."
+      }
+    ]
+  }
+]

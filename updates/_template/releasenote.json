@@ -1,0 +1,23 @@
+{
+  "summary": "One or two sentences shown in the update popup.",
+  "image": "cover.png",
+  "video": "demo.mp4",
+  "videoThumbnail": "demo.png",
+  "releaseNotes": [
+    {
+      "type": "new",
+      "text": "A new feature.",
+      "image": "feature.png"
+    },
+    {
+      "type": "improved",
+      "text": "Something got better."
+    },
+    {
+      "type": "fixed",
+      "text": "A bug was fixed.",
+      "video": "fix.mp4",
+      "thumbnail": "fix.png"
+    }
+  ]
+}
