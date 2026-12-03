@@ -1,0 +1,17 @@
+{
+  "summary": "A redesigned desktop profile with a working Getting started checklist, a new update window with videos and pictures, and a small update popup on Home.",
+  "releaseNotes": [
+    { "type": "new", "text": "Redesigned desktop profile with an Overview, an Account at a glance section and a Getting started checklist." },
+    { "type": "new", "text": "The Getting started checklist now reads your real notes, books and tasks, and each step opens the right screen." },
+    { "type": "new", "text": "Update available card in Profile, with View update, Release notes and Try again." },
+    { "type": "new", "text": "New update window on desktop with release videos, pictures and the list of past versions." },
+    { "type": "new", "text": "A small update popup on Home. Choose Maybe later and it will not show again for that update." },
+    { "type": "improved", "text": "Plan and update cards in Profile are richer, with version, date and size at a glance." },
+    { "type": "improved", "text": "The header card in Settings is redesigned and adapts to narrow and wide windows." },
+    { "type": "improved", "text": "Release notes now sit in one clean panel with coloured headings instead of separate sections." },
+    { "type": "improved", "text": "Release notes load per update from the Bookly releases page, with a built-in backup if they cannot be loaded." },
+    { "type": "fixed", "text": "Fixed Couldn't check for updates always showing in Settings." },
+    { "type": "fixed", "text": "Fixed Write your first note never ticking and the checklist counts being wrong." },
+    { "type": "fixed", "text": "Fixed a small layout overflow in the Account at a glance tiles." }
+  ]
+}
