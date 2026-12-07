@@ -1,0 +1,151 @@
+{
+  "summary": "Bookly now feels at home on desktop: a new profile, lock screen, sign-in, onboarding and Home, a friendly book mascot, smarter search and a new update window.",
+  "releaseNotes": [
+    {
+      "type": "new",
+      "text": "Redesigned desktop profile with an Overview, an Account at a glance section and a Getting started checklist.",
+      "image": "assets/new-profile-pc.png"
+    },
+    {
+      "type": "new",
+      "text": "The Getting started checklist reads your real notes, books and tasks, and each step opens the right screen.",
+      "image": "assets/getting-started.png"
+    },
+    {
+      "type": "new",
+      "text": "Desktop lock screen with a keyboard-friendly PIN pad and quick action chips.",
+      "image": "assets/new-lock-screen-pc.png"
+    },
+    {
+      "type": "new",
+      "text": "A friendly book mascot now holds the lock on both lock screens, and reacts when you type, get it right or get it wrong.",
+      "image": "assets/new-lock-screen-mobile.png"
+    },
+    {
+      "type": "new",
+      "text": "New desktop sign-in screen with a brand panel, built for mouse and keyboard."
+    },
+    {
+      "type": "new",
+      "text": "The book mascot waves hello on sign-in and sign-up, and cheers when your emailed code is right."
+    },
+    {
+      "type": "new",
+      "text": "Desktop onboarding that asks a few questions and sets up Bookly for you, including your tools, reminders and starter books.",
+      "image": "assets/new-onboard-pc.png"
+    },
+    {
+      "type": "new",
+      "text": "Onboarding on phones and small windows now has the animated mascot too, with hands that hold a pencil, a book or a heart.",
+      "image": "assets/new-onboard-mobile.png"
+    },
+    {
+      "type": "new",
+      "text": "New desktop Home with notes, quick actions and panels laid out for large screens."
+    },
+    {
+      "type": "new",
+      "text": "Desktop Books and book detail screens designed for wide windows."
+    },
+    {
+      "type": "new",
+      "text": "Guided tours that show you around Home, Books and Calendar the first time you use them."
+    },
+    {
+      "type": "new",
+      "text": "Search shows the mascot when nothing matches and suggests the closest real title, like Maybe you mean Chapter 1. Notes search inside a book works the same way.",
+      "image": "assets/new-notes-search.png"
+    },
+    {
+      "type": "new",
+      "text": "Update available card in Profile and Settings, with View update, Release notes and Try again."
+    },
+    {
+      "type": "new",
+      "text": "New update window on desktop with release videos, pictures and the list of past versions.",
+      "image": "assets/new-update-sheet-desktop.png"
+    },
+    {
+      "type": "new",
+      "text": "The update window on phones keeps Update now in view while the notes scroll.",
+      "image": "assets/new-update-sheet-mobile.png"
+    },
+    {
+      "type": "new",
+      "text": "A small update popup on Home with the mascot holding a gift. Choose Maybe later and it will not show again for that update.",
+      "image": "assets/new-update-popup.png"
+    },
+    {
+      "type": "new",
+      "text": "Notifications for an available update, finished backups and a gentle reminder when you have been away."
+    },
+    {
+      "type": "improved",
+      "text": "Search is faster to scan, with book covers shown next to results, and its filter chips now fit narrow windows."
+    },
+    {
+      "type": "improved",
+      "text": "The book detail header shows the book's real cover."
+    },
+    {
+      "type": "improved",
+      "text": "On Windows, opening Bookly again brings the open window to the front instead of starting a second copy."
+    },
+    {
+      "type": "improved",
+      "text": "Google sign-in on Windows now returns you to the window that is already open."
+    },
+    {
+      "type": "improved",
+      "text": "Plan and update cards in Profile are richer, with version, date and size at a glance."
+    },
+    {
+      "type": "improved",
+      "text": "The header card in Settings is redesigned and adapts to narrow and wide windows."
+    },
+    {
+      "type": "improved",
+      "text": "Release notes now sit in one clean panel with coloured headings instead of separate sections."
+    },
+    {
+      "type": "improved",
+      "text": "Release notes load per update from the Bookly releases page, with a built-in backup if they cannot be loaded."
+    },
+    {
+      "type": "improved",
+      "text": "Smoother animations across the update popup, with lighter effects so older PCs stay fast."
+    },
+    {
+      "type": "improved",
+      "text": "Typing the last digit of your PIN unlocks faster."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed Couldn't check for updates always showing in Settings."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed Write your first note never ticking and the checklist counts being wrong."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed white edges showing at the bottom of the update window."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed the update icon's glow being cut off and touching the title."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed the lock screen back button sometimes sitting on top of the number pad."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed the desktop layout being used on screens too small for it."
+    },
+    {
+      "type": "fixed",
+      "text": "Fixed a small layout overflow in the Account at a glance tiles."
+    }
+  ]
+}
